@@ -4,6 +4,8 @@ Sistema de aprendizaje de **Técnicas de Comunicación** (asignatura 1972, 4.º 
 
 **Usar la app:** https://fborrasumh.github.io/comunicia/
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25812347.svg)](https://doi.org/10.5281/zenodo.25812347)
+
 **Idiomas:** español (por defecto), inglés y portugués; selector en la barra superior (o `?lang=en` / `?lang=pt` en la URL).
 
 ## Qué hace
@@ -58,6 +60,10 @@ Cambia `src/curriculum.js`, `src/conductas.js`, `src/casos.js`, `src/banco.js`, 
 - María Dolores Van-der Hofstadt Clavero (Universidad Miguel Hernández de Elche) · ORCID [0009-0005-5530-249X](https://orcid.org/0009-0005-5530-249X)
 
 Construida a partir de la Guía Docente de la asignatura 1972 Técnicas de Comunicación (curso 2026-2027). Roles (CRediT): Fernando Borrás Rocher, conceptualización y software; profesorado de la asignatura, recursos (guía docente) y validación del contenido (pendiente). El motor deriva de [FamilIA](https://github.com/fborrasumh/familia) y [PediatrIA](https://github.com/fborrasumh/pediatria), y toma de [NefrIA](https://github.com/fborrasumh/nefria) la idea del error crítico no compensable.
+
+## Cómo citar
+
+Borrás Rocher, F.; Mira Solves, J. J.; Van-der Hofstadt Clavero, M. D. (2026). *ComunicIA* (v1.0.0) [Software]. DOI: [10.5281/zenodo.25812347](https://doi.org/10.5281/zenodo.25812347)
 
 ## Licencia
 
