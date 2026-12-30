@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "Si usas este software, cítalo con estos metadatos."
+title: "ComunicIA: sistema de aprendizaje de Técnicas de Comunicación construido a partir de su guía docente"
+type: software
+authors:
+  - family-names: "Borrás Rocher"
+    given-names: "Fernando"
+    affiliation: "Universidad Miguel Hernández de Elche"
+    orcid: "https://orcid.org/0000-0002-5519-4573"
+  - family-names: "Mira Solves"
+    given-names: "José Joaquín"
+    affiliation: "Universidad Miguel Hernández de Elche"
+    orcid: "https://orcid.org/0000-0001-6497-083X"
+  - family-names: "Van-der Hofstadt Clavero"
+    given-names: "María Dolores"
+    affiliation: "Universidad Miguel Hernández de Elche"
+    orcid: "https://orcid.org/0009-0005-5530-249X"
+version: "1.0.0"
+date-released: "2026-12-30"
+url: "https://fborrasumh.github.io/comunicia/"
+repository-code: "https://github.com/fborrasumh/comunicia"
+license: MIT

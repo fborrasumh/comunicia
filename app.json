@@ -1,0 +1,78 @@
+{
+  "slug": "comunicia",
+  "name": "ComunicIA",
+  "tagline": "Sistema de aprendizaje de Técnicas de Comunicación construido a partir de su guía docente",
+  "eyebrow": "Técnicas de Comunicación · 4.º del Grado en Medicina · Universidad Miguel Hernández de Elche",
+  "h1": "Lo difícil no es saberlo, *es decirlo*",
+  "lede": "Da una mala noticia, pide disculpas por un error, llama a la UCI a las tres de la mañana. Trece personas simuladas te escuchan, y solo te cuentan lo importante si te ganas su confianza.",
+  "logo_icon": "chat",
+  "ia": true,
+  "lang": "es",
+  "langs": [
+    "es",
+    "en",
+    "pt"
+  ],
+  "modules": [
+    "00-utils",
+    "10-persist",
+    "20-providers",
+    "30-verify",
+    "60-nav",
+    "65-i18n",
+    "70-report"
+  ],
+  "app_js": [
+    "i18n.js",
+    "curriculum.js",
+    "conductas.js",
+    "casos.js",
+    "banco.js",
+    "orales.js",
+    "evalua.js",
+    "nucleo.js",
+    "taller.js",
+    "ui.js"
+  ],
+  "i18n": {
+    "en": {
+      "title": "ComunicIA · Communication Techniques, from its course guide",
+      "eyebrow": "Communication Techniques · 4th year, Degree in Medicine · Miguel Hernández University of Elche",
+      "h1": "Knowing it isn’t the hard part. *Saying it is*",
+      "lede": "Break bad news, apologise for an error, phone the ICU at three in the morning. Thirteen simulated people are listening, and they only tell you what matters if you earn their trust."
+    },
+    "pt": {
+      "title": "ComunicIA · Técnicas de Comunicação, a partir do guia docente",
+      "eyebrow": "Técnicas de Comunicação · 4.º ano do curso de Medicina · Universidade Miguel Hernández de Elche",
+      "h1": "O difícil não é sabê-lo, *é dizê-lo*",
+      "lede": "Dê uma má notícia, peça desculpa por um erro, ligue para os cuidados intensivos às três da manhã. Treze pessoas simuladas ouvem-no, e só lhe contam o importante se ganhar a sua confiança."
+    }
+  },
+  "authors": [
+    {
+      "name": "Fernando Borrás Rocher",
+      "given": "Fernando",
+      "family": "Borrás Rocher",
+      "orcid": "0000-0002-5519-4573",
+      "affiliation": "Universidad Miguel Hernández de Elche",
+      "initials": "FB"
+    },
+    {
+      "name": "José Joaquín Mira Solves",
+      "given": "José Joaquín",
+      "family": "Mira Solves",
+      "orcid": "0000-0001-6497-083X",
+      "affiliation": "Universidad Miguel Hernández de Elche",
+      "initials": "JM"
+    },
+    {
+      "name": "María Dolores Van-der Hofstadt Clavero",
+      "given": "María Dolores",
+      "family": "Van-der Hofstadt Clavero",
+      "orcid": "0009-0005-5530-249X",
+      "affiliation": "Universidad Miguel Hernández de Elche",
+      "initials": "MV"
+    }
+  ],
+  "idea_credit": "Construida a partir de la Guía Docente de la asignatura 1972 Técnicas de Comunicación (curso 2026-2027); su profesorado figura como coautor."
+}
